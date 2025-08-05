@@ -38,5 +38,5 @@ ___
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/virtsudo/python-bank-simulation.git
-   cd banking-system-simulation
+   cd python-bank-simulation
    python3 ./Main.py
