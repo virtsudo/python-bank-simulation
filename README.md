@@ -16,7 +16,7 @@ A desktop-based **Banking System Simulation** built using **Python** for the bac
 ![Main Light](./img/main1.png)
 ## Main Page Dark
 ![Main Dark](./img/main3.png)
-## Main Page in Italian language
+## Main Page in Italian Language
 ![Main Italian](./img/main3.png)
 ## Language Page with 3 Language(3 extra not connected)
 ![Language](./img/main3.png)
